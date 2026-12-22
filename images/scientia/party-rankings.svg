@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="550" viewBox="0 0 960 550" role="img"><title>The race for the middle</title><desc>Two blocs. Winners closer to the geometric median appear higher.</desc><g font-family="Georgia,serif">
+<text x="40" y="51" font-size="34" fill="#20343c" text-anchor="start">The race for the middle</text>
+<text x="40" y="87" font-size="21" fill="#50646d" text-anchor="start">Two blocs. Winners closer to the geometric median appear higher.</text>
+<text x="312" y="143" font-size="26" fill="#20343c" text-anchor="middle">Greedy</text>
+<text x="648" y="143" font-size="26" fill="#20343c" text-anchor="middle">IPPO</text>
+<path d="M310 175 L650 175" stroke="#d9dedb" stroke-width="1"/>
+<path d="M310 220 L650 220" stroke="#d9dedb" stroke-width="1"/>
+<path d="M310 265 L650 265" stroke="#d9dedb" stroke-width="1"/>
+<path d="M310 310 L650 310" stroke="#d9dedb" stroke-width="1"/>
+<path d="M310 355 L650 355" stroke="#d9dedb" stroke-width="1"/>
+<path d="M310 400 L650 400" stroke="#d9dedb" stroke-width="1"/>
+<path d="M310 445 L650 445" stroke="#d9dedb" stroke-width="1"/>
+<path d="M310 490 L650 490" stroke="#d9dedb" stroke-width="1"/>
+<path d="M312 449.5 L648 481.0" stroke="#50646d" stroke-width="5"/>
+<circle cx="312" cy="449.5" r="7" fill="#50646d"/>
+<circle cx="648" cy="481.0" r="7" fill="#50646d"/>
+<text x="283" y="456.5" font-size="23" fill="#50646d" text-anchor="end">Plurality   0.91</text>
+<text x="675" y="488.0" font-size="23" fill="#50646d" text-anchor="start">0.98   Plurality</text>
+<path d="M312 328.0 L648 431.5" stroke="#b34255" stroke-width="5"/>
+<circle cx="312" cy="328.0" r="7" fill="#b34255"/>
+<circle cx="648" cy="431.5" r="7" fill="#b34255"/>
+<text x="283" y="309.0" font-size="23" fill="#b34255" text-anchor="end">Two-round   0.64</text>
+<text x="675" y="438.5" font-size="23" fill="#b34255" text-anchor="start">0.87   Two-round</text>
+<path d="M312 328.0 L648 382.0" stroke="#425eae" stroke-width="5"/>
+<circle cx="312" cy="328.0" r="7" fill="#425eae"/>
+<circle cx="648" cy="382.0" r="7" fill="#425eae"/>
+<text x="283" y="336.0" font-size="23" fill="#425eae" text-anchor="end">IRV   0.64</text>
+<text x="675" y="389.0" font-size="23" fill="#425eae" text-anchor="start">0.76   IRV</text>
+<path d="M312 206.5 L648 175.0" stroke="#20343c" stroke-width="5"/>
+<circle cx="312" cy="206.5" r="7" fill="#20343c"/>
+<circle cx="648" cy="175.0" r="7" fill="#20343c"/>
+<text x="283" y="213.5" font-size="23" fill="#20343c" text-anchor="end">Condorcet   0.37</text>
+<text x="675" y="182.0" font-size="23" fill="#20343c" text-anchor="start">0.30   Condorcet</text>
+<path d="M312 341.5 L648 260.5" stroke="#00796f" stroke-width="5"/>
+<circle cx="312" cy="341.5" r="7" fill="#00796f"/>
+<circle cx="648" cy="260.5" r="7" fill="#00796f"/>
+<text x="283" y="362.5" font-size="23" fill="#00796f" text-anchor="end">Approval   0.67</text>
+<text x="675" y="267.5" font-size="23" fill="#00796f" text-anchor="start">0.49   Approval</text>
+</g></svg>
