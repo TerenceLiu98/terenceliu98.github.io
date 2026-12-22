@@ -2010,6 +2010,7 @@
     ],
     "container-title": "Statistics",
     "id": "wu2025knowledge",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2017,485 +2018,1205 @@
         ]
       ]
     },
-    "volume": "59",
-    "issue": "2",
     "page": "470-497",
     "publisher": "Taylor & Francis",
     "title": "Knowledge distillation with adapted weight",
-    "type": "article-journal"
+    "type": "article-journal",
+    "volume": "59"
   },
   {
     "author": [
-      {"family": "Vaswani", "given": "Ashish"},
-      {"family": "Shazeer", "given": "Noam"},
-      {"family": "Parmar", "given": "Niki"},
-      {"family": "Uszkoreit", "given": "Jakob"},
-      {"family": "Jones", "given": "Llion"},
-      {"family": "Gomez", "given": "Aidan N."},
-      {"family": "Kaiser", "given": "Łukasz"},
-      {"family": "Polosukhin", "given": "Illia"}
+      {
+        "family": "Vaswani",
+        "given": "Ashish"
+      },
+      {
+        "family": "Shazeer",
+        "given": "Noam"
+      },
+      {
+        "family": "Parmar",
+        "given": "Niki"
+      },
+      {
+        "family": "Uszkoreit",
+        "given": "Jakob"
+      },
+      {
+        "family": "Jones",
+        "given": "Llion"
+      },
+      {
+        "family": "Gomez",
+        "given": "Aidan N."
+      },
+      {
+        "family": "Kaiser",
+        "given": "Łukasz"
+      },
+      {
+        "family": "Polosukhin",
+        "given": "Illia"
+      }
     ],
-    "container-title": "Advances in Neural Information Processing Systems",
+    "container-title": "Advances in neural information processing systems",
     "id": "vaswani2017attention",
-    "issued": {"date-parts": [[2017]]},
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
     "title": "Attention is all you need",
     "type": "paper-conference"
   },
   {
     "author": [
-      {"family": "Sennrich", "given": "Rico"},
-      {"family": "Haddow", "given": "Barry"},
-      {"family": "Birch", "given": "Alexandra"}
+      {
+        "family": "Sennrich",
+        "given": "Rico"
+      },
+      {
+        "family": "Haddow",
+        "given": "Barry"
+      },
+      {
+        "family": "Birch",
+        "given": "Alexandra"
+      }
     ],
-    "container-title": "Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics",
+    "container-title": "Proceedings of the 54th annual meeting of the association for computational linguistics",
     "id": "sennrich2016bpe",
-    "issued": {"date-parts": [[2016]]},
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
     "page": "1715-1725",
     "title": "Neural machine translation of rare words with subword units",
     "type": "paper-conference"
   },
   {
     "author": [
-      {"family": "Ouyang", "given": "Long"},
-      {"family": "Wu", "given": "Jeffrey"},
-      {"family": "Jiang", "given": "Xu"},
-      {"family": "Almeida", "given": "Diogo"},
-      {"family": "Wainwright", "given": "Carroll L."},
-      {"family": "Mishkin", "given": "Pamela"},
-      {"family": "Zhang", "given": "Chong"},
-      {"family": "Agarwal", "given": "Sandhini"},
-      {"family": "Slama", "given": "Katarina"},
-      {"family": "Ray", "given": "Alex"},
-      {"family": "others", "given": ""}
+      {
+        "family": "Ouyang",
+        "given": "Long"
+      },
+      {
+        "family": "Wu",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Jiang",
+        "given": "Xu"
+      },
+      {
+        "family": "Almeida",
+        "given": "Diogo"
+      },
+      {
+        "family": "Wainwright",
+        "given": "Carroll L."
+      },
+      {
+        "family": "Mishkin",
+        "given": "Pamela"
+      },
+      {
+        "family": "Zhang",
+        "given": "Chong"
+      },
+      {
+        "family": "Agarwal",
+        "given": "Sandhini"
+      },
+      {
+        "family": "Slama",
+        "given": "Katarina"
+      },
+      {
+        "family": "Ray",
+        "given": "Alex"
+      },
+      {
+        "family": "others"
+      }
     ],
-    "container-title": "Advances in Neural Information Processing Systems",
+    "container-title": "Advances in neural information processing systems",
     "id": "ouyang2022instructgpt",
-    "issued": {"date-parts": [[2022]]},
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
     "title": "Training language models to follow instructions with human feedback",
     "type": "paper-conference"
   },
   {
     "author": [
-      {"family": "Rafailov", "given": "Rafael"},
-      {"family": "Sharma", "given": "Archit"},
-      {"family": "Mitchell", "given": "Eric"},
-      {"family": "Ermon", "given": "Stefano"},
-      {"family": "Manning", "given": "Christopher D."},
-      {"family": "Finn", "given": "Chelsea"}
+      {
+        "family": "Rafailov",
+        "given": "Rafael"
+      },
+      {
+        "family": "Sharma",
+        "given": "Archit"
+      },
+      {
+        "family": "Mitchell",
+        "given": "Eric"
+      },
+      {
+        "family": "Ermon",
+        "given": "Stefano"
+      },
+      {
+        "family": "Manning",
+        "given": "Christopher D."
+      },
+      {
+        "family": "Finn",
+        "given": "Chelsea"
+      }
     ],
-    "container-title": "Advances in Neural Information Processing Systems",
+    "container-title": "Advances in neural information processing systems",
     "id": "rafailov2023dpo",
-    "issued": {"date-parts": [[2023]]},
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "title": "Direct preference optimization: Your language model is secretly a reward model",
+    "title-short": "Direct preference optimization",
     "type": "paper-conference"
   },
   {
     "author": [
-      {"family": "Touvron", "given": "Hugo"},
-      {"family": "Martin", "given": "Louis"},
-      {"family": "Stone", "given": "Kevin"},
-      {"family": "others", "given": ""}
+      {
+        "family": "Touvron",
+        "given": "Hugo"
+      },
+      {
+        "family": "Martin",
+        "given": "Louis"
+      },
+      {
+        "family": "Stone",
+        "given": "Kevin"
+      },
+      {
+        "family": "others"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2307.09288",
     "id": "touvron2023llama2",
-    "issued": {"date-parts": [[2023]]},
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "title": "Llama 2: Open foundation and fine-tuned chat models",
+    "title-short": "Llama 2",
     "type": "article-journal"
   },
   {
     "author": [
-      {"family": "Wang", "given": "Kevin"},
-      {"family": "Variengien", "given": "Alexandre"},
-      {"family": "Conmy", "given": "Arthur"},
-      {"family": "Shlegeris", "given": "Buck"},
-      {"family": "Steinhardt", "given": "Jacob"}
+      {
+        "family": "Wang",
+        "given": "Kevin"
+      },
+      {
+        "family": "Variengien",
+        "given": "Alexandre"
+      },
+      {
+        "family": "Conmy",
+        "given": "Arthur"
+      },
+      {
+        "family": "Shlegeris",
+        "given": "Buck"
+      },
+      {
+        "family": "Steinhardt",
+        "given": "Jacob"
+      }
     ],
-    "container-title": "International Conference on Learning Representations",
+    "container-title": "International conference on learning representations",
     "id": "wang2023ioi",
-    "issued": {"date-parts": [[2023]]},
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "title": "Interpretability in the wild: A circuit for indirect object identification in GPT-2 small",
+    "title-short": "Interpretability in the wild",
     "type": "paper-conference"
   },
   {
     "author": [
-      {"family": "Belrose", "given": "Nora"},
-      {"family": "Furman", "given": "Zach"},
-      {"family": "Smith", "given": "Logan"},
-      {"family": "Halawi", "given": "Danny"},
-      {"family": "Ostrovsky", "given": "Igor"},
-      {"family": "McKinney", "given": "Lev"},
-      {"family": "Biderman", "given": "Stella"},
-      {"family": "Steinhardt", "given": "Jacob"}
+      {
+        "family": "Belrose",
+        "given": "Nora"
+      },
+      {
+        "family": "Furman",
+        "given": "Zach"
+      },
+      {
+        "family": "Smith",
+        "given": "Logan"
+      },
+      {
+        "family": "Halawi",
+        "given": "Danny"
+      },
+      {
+        "family": "Ostrovsky",
+        "given": "Igor"
+      },
+      {
+        "family": "McKinney",
+        "given": "Lev"
+      },
+      {
+        "family": "Biderman",
+        "given": "Stella"
+      },
+      {
+        "family": "Steinhardt",
+        "given": "Jacob"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2303.08112",
     "id": "belrose2023tunedlens",
-    "issued": {"date-parts": [[2023]]},
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "title": "Eliciting latent predictions from transformers with the tuned lens",
     "type": "article-journal"
   },
   {
     "author": [
-      {"family": "Conmy", "given": "Arthur"},
-      {"family": "Mavor-Parker", "given": "Augustine N."},
-      {"family": "Lynch", "given": "Aengus"},
-      {"family": "Heimersheim", "given": "Stefan"},
-      {"family": "Garriga-Alonso", "given": "Adrià"}
+      {
+        "family": "Conmy",
+        "given": "Arthur"
+      },
+      {
+        "family": "Mavor-Parker",
+        "given": "Augustine N."
+      },
+      {
+        "family": "Lynch",
+        "given": "Aengus"
+      },
+      {
+        "family": "Heimersheim",
+        "given": "Stefan"
+      },
+      {
+        "family": "Garriga-Alonso",
+        "given": "Adrià"
+      }
     ],
-    "container-title": "Advances in Neural Information Processing Systems",
+    "container-title": "Advances in neural information processing systems",
     "id": "conmy2023acdc",
-    "issued": {"date-parts": [[2023]]},
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "title": "Towards automated circuit discovery for mechanistic interpretability",
     "type": "paper-conference"
   },
   {
     "author": [
-      {"family": "Zou", "given": "Andy"},
-      {"family": "Phan", "given": "Long"},
-      {"family": "Chen", "given": "Sarah"},
-      {"family": "Campbell", "given": "James"},
-      {"family": "Guo", "given": "Phillip"},
-      {"family": "Ren", "given": "Richard"},
-      {"family": "Pan", "given": "Alexander"},
-      {"family": "Yin", "given": "Xuwang"},
-      {"family": "Mazeika", "given": "Mantas"},
-      {"family": "Dombrowski", "given": "Ann-Kathrin"},
-      {"family": "others", "given": ""}
+      {
+        "family": "Zou",
+        "given": "Andy"
+      },
+      {
+        "family": "Phan",
+        "given": "Long"
+      },
+      {
+        "family": "Chen",
+        "given": "Sarah"
+      },
+      {
+        "family": "Campbell",
+        "given": "James"
+      },
+      {
+        "family": "Guo",
+        "given": "Phillip"
+      },
+      {
+        "family": "Ren",
+        "given": "Richard"
+      },
+      {
+        "family": "Pan",
+        "given": "Alexander"
+      },
+      {
+        "family": "Yin",
+        "given": "Xuwang"
+      },
+      {
+        "family": "Mazeika",
+        "given": "Mantas"
+      },
+      {
+        "family": "Dombrowski",
+        "given": "Ann-Kathrin"
+      },
+      {
+        "family": "others"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2310.01405",
     "id": "zou2023repe",
-    "issued": {"date-parts": [[2023]]},
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "title": "Representation engineering: A top-down approach to AI transparency",
+    "title-short": "Representation engineering",
     "type": "article-journal"
   },
   {
     "author": [
-      {"family": "Li", "given": "Jianing"},
-      {"family": "Papyan", "given": "Vardan"}
+      {
+        "family": "Li",
+        "given": "Jianing"
+      },
+      {
+        "family": "Papyan",
+        "given": "Vardan"
+      }
     ],
-    "container-title": "Advances in Neural Information Processing Systems",
+    "container-title": "Advances in neural information processing systems",
     "id": "li2023residual",
-    "issued": {"date-parts": [[2023]]},
-    "volume": "36",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "page": "57660-57712",
-    "title": "Residual alignment: uncovering the mechanisms of residual networks",
-    "type": "paper-conference"
+    "title": "Residual alignment: Uncovering the mechanisms of residual networks",
+    "title-short": "Residual alignment",
+    "type": "paper-conference",
+    "volume": "36"
   },
   {
+    "URL": "https://arxiv.org/abs/2502.15208",
     "author": [
-      {"family": "Wang", "given": "Zhilin"},
-      {"family": "Li", "given": "Yafu"},
-      {"family": "Yan", "given": "Jianhao"},
-      {"family": "Cheng", "given": "Yu"},
-      {"family": "Zhang", "given": "Yue"}
+      {
+        "family": "Wang",
+        "given": "Zhilin"
+      },
+      {
+        "family": "Li",
+        "given": "Yafu"
+      },
+      {
+        "family": "Yan",
+        "given": "Jianhao"
+      },
+      {
+        "family": "Cheng",
+        "given": "Yu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yue"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2502.15208",
     "id": "wang2025attractor",
-    "issued": {"date-parts": [[2025]]},
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
     "title": "Unveiling attractor cycles in large language models: A dynamical systems view of successive paraphrasing",
-    "type": "article-journal",
-    "URL": "https://arxiv.org/abs/2502.15208"
+    "title-short": "Unveiling attractor cycles in large language models",
+    "type": "article-journal"
   },
   {
+    "URL": "https://arxiv.org/abs/2407.04503",
     "author": [
-      {"family": "Perez", "given": "Jérémy"},
-      {"family": "Kovač", "given": "Grgur"},
-      {"family": "Léger", "given": "Corentin"},
-      {"family": "Colas", "given": "Cédric"},
-      {"family": "Molinaro", "given": "Gaia"},
-      {"family": "Derex", "given": "Maxime"},
-      {"family": "Oudeyer", "given": "Pierre-Yves"},
-      {"family": "Moulin-Frier", "given": "Clément"}
+      {
+        "family": "Perez",
+        "given": "Jérémy"
+      },
+      {
+        "family": "Kovač",
+        "given": "Grgur"
+      },
+      {
+        "family": "Léger",
+        "given": "Corentin"
+      },
+      {
+        "family": "Colas",
+        "given": "Cédric"
+      },
+      {
+        "family": "Molinaro",
+        "given": "Gaia"
+      },
+      {
+        "family": "Derex",
+        "given": "Maxime"
+      },
+      {
+        "family": "Oudeyer",
+        "given": "Pierre-Yves"
+      },
+      {
+        "family": "Moulin-Frier",
+        "given": "Clément"
+      }
     ],
-    "container-title": "International Conference on Learning Representations (ICLR)",
+    "container-title": "International conference on learning representations (ICLR)",
     "id": "perez2025telephone",
-    "issued": {"date-parts": [[2025]]},
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
     "title": "When LLMs play the telephone game: Cultural attractors as conceptual tools to evaluate LLMs in multi-turn settings",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2407.04503"
+    "title-short": "When LLMs play the telephone game",
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2501.16783",
     "author": [
-      {"family": "Carson", "given": "Jack David"}
+      {
+        "family": "Carson",
+        "given": "Jack David"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2501.16783",
     "id": "carson2025severity",
-    "issued": {"date-parts": [[2025]]},
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
     "title": "A stochastic dynamical theory of LLM self-adversariality: Modeling severity drift as a critical process",
-    "type": "article-journal",
-    "URL": "https://arxiv.org/abs/2501.16783"
+    "title-short": "A stochastic dynamical theory of LLM self-adversariality",
+    "type": "article-journal"
   },
   {
+    "URL": "https://arxiv.org/abs/2310.01798",
     "author": [
-      {"family": "Huang", "given": "Jie"},
-      {"family": "Chen", "given": "Xinyun"},
-      {"family": "Mishra", "given": "Swaroop"},
-      {"family": "Zheng", "given": "Huaixiu Steven"},
-      {"family": "Yu", "given": "Adams Wei"},
-      {"family": "Song", "given": "Xinying"},
-      {"family": "Zhou", "given": "Denny"}
+      {
+        "family": "Huang",
+        "given": "Jie"
+      },
+      {
+        "family": "Chen",
+        "given": "Xinyun"
+      },
+      {
+        "family": "Mishra",
+        "given": "Swaroop"
+      },
+      {
+        "family": "Zheng",
+        "given": "Huaixiu Steven"
+      },
+      {
+        "family": "Yu",
+        "given": "Adams Wei"
+      },
+      {
+        "family": "Song",
+        "given": "Xinying"
+      },
+      {
+        "family": "Zhou",
+        "given": "Denny"
+      }
     ],
-    "container-title": "International Conference on Learning Representations (ICLR)",
+    "container-title": "International conference on learning representations (ICLR)",
     "id": "huang2024selfcorrect",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Large language models cannot self-correct reasoning yet",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2310.01798"
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2406.01297",
     "author": [
-      {"family": "Kamoi", "given": "Ryo"},
-      {"family": "Zhang", "given": "Yusen"},
-      {"family": "Zhang", "given": "Nan"},
-      {"family": "Han", "given": "Jiawei"},
-      {"family": "Zhang", "given": "Rui"}
+      {
+        "family": "Kamoi",
+        "given": "Ryo"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yusen"
+      },
+      {
+        "family": "Zhang",
+        "given": "Nan"
+      },
+      {
+        "family": "Han",
+        "given": "Jiawei"
+      },
+      {
+        "family": "Zhang",
+        "given": "Rui"
+      }
     ],
     "container-title": "Transactions of the Association for Computational Linguistics",
     "id": "kamoi2024selfcorrection",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "When can LLMs actually correct their own mistakes? A critical survey of self-correction of LLMs",
-    "type": "article-journal",
-    "URL": "https://arxiv.org/abs/2406.01297"
+    "type": "article-journal"
   },
   {
+    "URL": "https://arxiv.org/abs/2402.18272",
     "author": [
-      {"family": "Wang", "given": "Qineng"},
-      {"family": "Wang", "given": "Zihao"},
-      {"family": "Su", "given": "Ying"},
-      {"family": "Tong", "given": "Hanghang"},
-      {"family": "Song", "given": "Yangqiu"}
+      {
+        "family": "Wang",
+        "given": "Qineng"
+      },
+      {
+        "family": "Wang",
+        "given": "Zihao"
+      },
+      {
+        "family": "Su",
+        "given": "Ying"
+      },
+      {
+        "family": "Tong",
+        "given": "Hanghang"
+      },
+      {
+        "family": "Song",
+        "given": "Yangqiu"
+      }
     ],
-    "container-title": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "container-title": "Annual meeting of the association for computational linguistics (ACL)",
     "id": "wang2024multiagent",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Rethinking the bounds of LLM reasoning: Are multi-agent discussions the key?",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2402.18272"
+    "title-short": "Rethinking the bounds of LLM reasoning",
+    "type": "paper-conference"
   },
   {
+    "URL": "https://www.nature.com/articles/s41586-024-07566-y",
     "author": [
-      {"family": "Shumailov", "given": "Ilia"},
-      {"family": "Shumaylov", "given": "Zakhar"},
-      {"family": "Zhao", "given": "Yiren"},
-      {"family": "Papernot", "given": "Nicolas"},
-      {"family": "Anderson", "given": "Ross"},
-      {"family": "Gal", "given": "Yarin"}
+      {
+        "family": "Shumailov",
+        "given": "Ilia"
+      },
+      {
+        "family": "Shumaylov",
+        "given": "Zakhar"
+      },
+      {
+        "family": "Zhao",
+        "given": "Yiren"
+      },
+      {
+        "family": "Papernot",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Anderson",
+        "given": "Ross"
+      },
+      {
+        "family": "Gal",
+        "given": "Yarin"
+      }
     ],
     "container-title": "Nature",
     "id": "shumailov2024collapse",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "AI models collapse when trained on recursively generated data",
-    "type": "article-journal",
-    "URL": "https://www.nature.com/articles/s41586-024-07566-y"
+    "type": "article-journal"
   },
   {
+    "URL": "https://arxiv.org/abs/2310.00429",
     "author": [
-      {"family": "Bertrand", "given": "Quentin"},
-      {"family": "Bose", "given": "Avishek Joey"},
-      {"family": "Duplessis", "given": "Alexandre"},
-      {"family": "Jiralerspong", "given": "Marco"},
-      {"family": "Gidel", "given": "Gauthier"}
+      {
+        "family": "Bertrand",
+        "given": "Quentin"
+      },
+      {
+        "family": "Bose",
+        "given": "Avishek Joey"
+      },
+      {
+        "family": "Duplessis",
+        "given": "Alexandre"
+      },
+      {
+        "family": "Jiralerspong",
+        "given": "Marco"
+      },
+      {
+        "family": "Gidel",
+        "given": "Gauthier"
+      }
     ],
-    "container-title": "International Conference on Learning Representations (ICLR)",
+    "container-title": "International conference on learning representations (ICLR)",
     "id": "bertrand2024stability",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "On the stability of iterative retraining of generative models",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2310.00429"
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2402.07043",
     "author": [
-      {"family": "Dohmatob", "given": "Elvis"},
-      {"family": "Feng", "given": "Yunzhen"},
-      {"family": "Yang", "given": "Pu"},
-      {"family": "Charton", "given": "François"},
-      {"family": "Kempe", "given": "Julia"}
+      {
+        "family": "Dohmatob",
+        "given": "Elvis"
+      },
+      {
+        "family": "Feng",
+        "given": "Yunzhen"
+      },
+      {
+        "family": "Yang",
+        "given": "Pu"
+      },
+      {
+        "family": "Charton",
+        "given": "François"
+      },
+      {
+        "family": "Kempe",
+        "given": "Julia"
+      }
     ],
-    "container-title": "International Conference on Machine Learning (ICML)",
+    "container-title": "International conference on machine learning (ICML)",
     "id": "dohmatob2024tale",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "A tale of tails: Model collapse as a change of scaling laws",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2402.07043"
+    "title-short": "A tale of tails",
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2404.01413",
     "author": [
-      {"family": "Gerstgrasser", "given": "Matthias"},
-      {"family": "Schaeffer", "given": "Rylan"},
-      {"family": "Dey", "given": "Apratim"},
-      {"family": "Rafailov", "given": "Rafael"},
-      {"family": "Sleight", "given": "Henry"},
-      {"family": "Hughes", "given": "John"},
-      {"family": "Korbak", "given": "Tomasz"},
-      {"family": "Agrawal", "given": "Rajashree"},
-      {"family": "Pai", "given": "Dhruv"},
-      {"family": "Gromov", "given": "Andrey"},
-      {"family": "Roberts", "given": "Daniel A."},
-      {"family": "Yang", "given": "Diyi"},
-      {"family": "Donoho", "given": "David L."},
-      {"family": "Koyejo", "given": "Sanmi"}
+      {
+        "family": "Gerstgrasser",
+        "given": "Matthias"
+      },
+      {
+        "family": "Schaeffer",
+        "given": "Rylan"
+      },
+      {
+        "family": "Dey",
+        "given": "Apratim"
+      },
+      {
+        "family": "Rafailov",
+        "given": "Rafael"
+      },
+      {
+        "family": "Sleight",
+        "given": "Henry"
+      },
+      {
+        "family": "Hughes",
+        "given": "John"
+      },
+      {
+        "family": "Korbak",
+        "given": "Tomasz"
+      },
+      {
+        "family": "Agrawal",
+        "given": "Rajashree"
+      },
+      {
+        "family": "Pai",
+        "given": "Dhruv"
+      },
+      {
+        "family": "Gromov",
+        "given": "Andrey"
+      },
+      {
+        "family": "Roberts",
+        "given": "Daniel A."
+      },
+      {
+        "family": "Yang",
+        "given": "Diyi"
+      },
+      {
+        "family": "Donoho",
+        "given": "David L."
+      },
+      {
+        "family": "Koyejo",
+        "given": "Sanmi"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2404.01413",
     "id": "gerstgrasser2024accumulating",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Is model collapse inevitable? Breaking the curse of recursion by accumulating real and synthetic data",
-    "type": "article-journal",
-    "URL": "https://arxiv.org/abs/2404.01413"
+    "type": "article-journal"
   },
   {
+    "URL": "https://arxiv.org/abs/2310.06452",
     "author": [
-      {"family": "Kirk", "given": "Robert"},
-      {"family": "Mediratta", "given": "Ishita"},
-      {"family": "Nalmpantis", "given": "Christoforos"},
-      {"family": "Luketina", "given": "Jelena"},
-      {"family": "Hambro", "given": "Eric"},
-      {"family": "Grefenstette", "given": "Edward"},
-      {"family": "Raileanu", "given": "Roberta"}
+      {
+        "family": "Kirk",
+        "given": "Robert"
+      },
+      {
+        "family": "Mediratta",
+        "given": "Ishita"
+      },
+      {
+        "family": "Nalmpantis",
+        "given": "Christoforos"
+      },
+      {
+        "family": "Luketina",
+        "given": "Jelena"
+      },
+      {
+        "family": "Hambro",
+        "given": "Eric"
+      },
+      {
+        "family": "Grefenstette",
+        "given": "Edward"
+      },
+      {
+        "family": "Raileanu",
+        "given": "Roberta"
+      }
     ],
-    "container-title": "International Conference on Learning Representations (ICLR)",
+    "container-title": "International conference on learning representations (ICLR)",
     "id": "kirk2024rlhfdiversity",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Understanding the effects of RLHF on LLM generalisation and diversity",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2310.06452"
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2309.05196",
     "author": [
-      {"family": "Padmakumar", "given": "Vishakh"},
-      {"family": "He", "given": "He"}
+      {
+        "family": "Padmakumar",
+        "given": "Vishakh"
+      },
+      {
+        "family": "He",
+        "given": "He"
+      }
     ],
-    "container-title": "International Conference on Learning Representations (ICLR)",
+    "container-title": "International conference on learning representations (ICLR)",
     "id": "padmakumar2024diversity",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Does writing with language models reduce content diversity?",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2309.05196"
+    "type": "paper-conference"
   },
   {
+    "URL": "https://www.science.org/doi/10.1126/sciadv.adn5290",
     "author": [
-      {"family": "Doshi", "given": "Anil R."},
-      {"family": "Hauser", "given": "Oliver P."}
+      {
+        "family": "Doshi",
+        "given": "Anil R."
+      },
+      {
+        "family": "Hauser",
+        "given": "Oliver P."
+      }
     ],
     "container-title": "Science Advances",
     "id": "doshi2024creativity",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
-    "type": "article-journal",
-    "URL": "https://www.science.org/doi/10.1126/sciadv.adn5290"
+    "type": "article-journal"
   },
   {
+    "URL": "https://www.anthropic.com/research/many-shot-jailbreaking",
     "author": [
-      {"family": "Anil", "given": "Cem"},
-      {"family": "Durmus", "given": "Esin"},
-      {"family": "Sharma", "given": "Mrinank"},
-      {"family": "Benton", "given": "Joe"},
-      {"family": "Kundu", "given": "Sandipan"},
-      {"family": "Batson", "given": "Joshua"}
+      {
+        "family": "Anil",
+        "given": "Cem"
+      },
+      {
+        "family": "Durmus",
+        "given": "Esin"
+      },
+      {
+        "family": "Sharma",
+        "given": "Mrinank"
+      },
+      {
+        "family": "Benton",
+        "given": "Joe"
+      },
+      {
+        "family": "Kundu",
+        "given": "Sandipan"
+      },
+      {
+        "family": "Batson",
+        "given": "Joshua"
+      }
     ],
-    "container-title": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "container-title": "Advances in neural information processing systems (NeurIPS)",
     "id": "anil2024manyshot",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Many-shot jailbreaking",
-    "type": "paper-conference",
-    "URL": "https://www.anthropic.com/research/many-shot-jailbreaking"
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2404.01833",
     "author": [
-      {"family": "Russinovich", "given": "Mark"},
-      {"family": "Salem", "given": "Ahmed"},
-      {"family": "Eldan", "given": "Ronen"}
+      {
+        "family": "Russinovich",
+        "given": "Mark"
+      },
+      {
+        "family": "Salem",
+        "given": "Ahmed"
+      },
+      {
+        "family": "Eldan",
+        "given": "Ronen"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2404.01833",
     "id": "russinovich2024crescendo",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Great, now write an article about that: The crescendo multi-turn LLM jailbreak attack",
-    "type": "article-journal",
-    "URL": "https://arxiv.org/abs/2404.01833"
+    "title-short": "Great, now write an article about that",
+    "type": "article-journal"
   },
   {
+    "URL": "https://arxiv.org/abs/2304.11082",
     "author": [
-      {"family": "Wolf", "given": "Yotam"},
-      {"family": "Wies", "given": "Noam"},
-      {"family": "Avnery", "given": "Oshri"},
-      {"family": "Levine", "given": "Yoav"},
-      {"family": "Shashua", "given": "Amnon"}
+      {
+        "family": "Wolf",
+        "given": "Yotam"
+      },
+      {
+        "family": "Wies",
+        "given": "Noam"
+      },
+      {
+        "family": "Avnery",
+        "given": "Oshri"
+      },
+      {
+        "family": "Levine",
+        "given": "Yoav"
+      },
+      {
+        "family": "Shashua",
+        "given": "Amnon"
+      }
     ],
-    "container-title": "International Conference on Machine Learning (ICML)",
+    "container-title": "International conference on machine learning (ICML)",
     "id": "wolf2024limitations",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Fundamental limitations of alignment in large language models",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2304.11082"
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2406.05946",
     "author": [
-      {"family": "Qi", "given": "Xiangyu"},
-      {"family": "Panda", "given": "Ashwinee"},
-      {"family": "Lyu", "given": "Kaifeng"},
-      {"family": "Ma", "given": "Xiao"},
-      {"family": "Roy", "given": "Subhrajit"},
-      {"family": "Beirami", "given": "Ahmad"},
-      {"family": "Mittal", "given": "Prateek"},
-      {"family": "Henderson", "given": "Peter"}
+      {
+        "family": "Qi",
+        "given": "Xiangyu"
+      },
+      {
+        "family": "Panda",
+        "given": "Ashwinee"
+      },
+      {
+        "family": "Lyu",
+        "given": "Kaifeng"
+      },
+      {
+        "family": "Ma",
+        "given": "Xiao"
+      },
+      {
+        "family": "Roy",
+        "given": "Subhrajit"
+      },
+      {
+        "family": "Beirami",
+        "given": "Ahmad"
+      },
+      {
+        "family": "Mittal",
+        "given": "Prateek"
+      },
+      {
+        "family": "Henderson",
+        "given": "Peter"
+      }
     ],
-    "container-title": "International Conference on Learning Representations (ICLR)",
+    "container-title": "International conference on learning representations (ICLR)",
     "id": "qi2025shallow",
-    "issued": {"date-parts": [[2025]]},
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
     "title": "Safety alignment should be made more than just a few tokens deep",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2406.05946"
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2303.17651",
     "author": [
-      {"family": "Madaan", "given": "Aman"},
-      {"family": "Tandon", "given": "Niket"},
-      {"family": "Gupta", "given": "Prakhar"},
-      {"family": "Hallinan", "given": "Skyler"},
-      {"family": "Gao", "given": "Luyu"},
-      {"family": "Wiegreffe", "given": "Sarah"},
-      {"family": "Alon", "given": "Uri"},
-      {"family": "Dziri", "given": "Nouha"},
-      {"family": "Prabhumoye", "given": "Shrimai"},
-      {"family": "Yang", "given": "Yiming"},
-      {"family": "Gupta", "given": "Shashank"},
-      {"family": "Majumder", "given": "Bodhisattwa Prasad"},
-      {"family": "Hermann", "given": "Katherine"},
-      {"family": "Welleck", "given": "Sean"},
-      {"family": "Yazdanbakhsh", "given": "Amir"},
-      {"family": "Clark", "given": "Peter"}
+      {
+        "family": "Madaan",
+        "given": "Aman"
+      },
+      {
+        "family": "Tandon",
+        "given": "Niket"
+      },
+      {
+        "family": "Gupta",
+        "given": "Prakhar"
+      },
+      {
+        "family": "Hallinan",
+        "given": "Skyler"
+      },
+      {
+        "family": "Gao",
+        "given": "Luyu"
+      },
+      {
+        "family": "Wiegreffe",
+        "given": "Sarah"
+      },
+      {
+        "family": "Alon",
+        "given": "Uri"
+      },
+      {
+        "family": "Dziri",
+        "given": "Nouha"
+      },
+      {
+        "family": "Prabhumoye",
+        "given": "Shrimai"
+      },
+      {
+        "family": "Yang",
+        "given": "Yiming"
+      },
+      {
+        "family": "Gupta",
+        "given": "Shashank"
+      },
+      {
+        "family": "Majumder",
+        "given": "Bodhisattwa Prasad"
+      },
+      {
+        "family": "Hermann",
+        "given": "Katherine"
+      },
+      {
+        "family": "Welleck",
+        "given": "Sean"
+      },
+      {
+        "family": "Yazdanbakhsh",
+        "given": "Amir"
+      },
+      {
+        "family": "Clark",
+        "given": "Peter"
+      }
     ],
-    "container-title": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "container-title": "Advances in neural information processing systems (NeurIPS)",
     "id": "madaan2023selfrefine",
-    "issued": {"date-parts": [[2023]]},
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
     "title": "Self-refine: Iterative refinement with self-feedback",
-    "type": "paper-conference",
-    "URL": "https://arxiv.org/abs/2303.17651"
+    "title-short": "Self-refine",
+    "type": "paper-conference"
   },
   {
+    "URL": "https://arxiv.org/abs/2410.02724",
     "author": [
-      {"family": "Zekri", "given": "Oussama"},
-      {"family": "Odonnat", "given": "Ambroise"},
-      {"family": "Benechehab", "given": "Abdelhakim"},
-      {"family": "Bleistein", "given": "Linus"},
-      {"family": "Boullé", "given": "Nicolas"},
-      {"family": "Redko", "given": "Ievgen"}
+      {
+        "family": "Zekri",
+        "given": "Oussama"
+      },
+      {
+        "family": "Odonnat",
+        "given": "Ambroise"
+      },
+      {
+        "family": "Benechehab",
+        "given": "Abdelhakim"
+      },
+      {
+        "family": "Bleistein",
+        "given": "Linus"
+      },
+      {
+        "family": "Boullé",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Redko",
+        "given": "Ievgen"
+      }
     ],
     "container-title": "arXiv preprint arXiv:2410.02724",
     "id": "zekri2024markov",
-    "issued": {"date-parts": [[2024]]},
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
     "title": "Large language models as Markov chains",
-    "type": "article-journal",
-    "URL": "https://arxiv.org/abs/2410.02724"
+    "type": "article-journal"
   },
   {
-    "id": "hotelling1929stability",
-    "type": "article-journal",
-    "title": "Stability in Competition",
+    "DOI": "10.2307/2224214",
+    "URL": "https://doi.org/10.2307/2224214",
     "author": [
       {
         "family": "Hotelling",
         "given": "Harold"
       }
     ],
+    "container-title": "The Economic Journal",
+    "id": "hotelling1929stability",
     "issued": {
       "date-parts": [
         [
@@ -2503,20 +3224,18 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.2307/2224214",
-    "DOI": "10.2307/2224214",
-    "container-title": "The Economic Journal"
+    "title": "Stability in Competition",
+    "type": "article-journal"
   },
   {
-    "id": "downs1957democracy",
-    "type": "book",
-    "title": "An Economic Theory of Democracy",
+    "URL": "https://search.worldcat.org/title/An-economic-theory-of-democracy/oclc/186557900",
     "author": [
       {
         "family": "Downs",
         "given": "Anthony"
       }
     ],
+    "id": "downs1957democracy",
     "issued": {
       "date-parts": [
         [
@@ -2524,19 +3243,21 @@
         ]
       ]
     },
-    "URL": "https://search.worldcat.org/title/An-economic-theory-of-democracy/oclc/186557900",
-    "publisher": "Harper"
+    "publisher": "Harper",
+    "title": "An Economic Theory of Democracy",
+    "type": "book"
   },
   {
-    "id": "stokes1963spatial",
-    "type": "article-journal",
-    "title": "Spatial Models of Party Competition",
+    "URL": "https://www.cambridge.org/core/product/identifier/S0003055400240495/type/journal_article",
     "author": [
       {
         "family": "Stokes",
         "given": "Donald E."
       }
     ],
+    "container-title": "American Political Science Review",
+    "id": "stokes1963spatial",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2544,22 +3265,23 @@
         ]
       ]
     },
-    "URL": "https://www.cambridge.org/core/product/identifier/S0003055400240495/type/journal_article",
-    "container-title": "American Political Science Review",
-    "volume": "57",
-    "issue": "2",
-    "page": "368-377"
+    "page": "368-377",
+    "title": "Spatial Models of Party Competition",
+    "type": "article-journal",
+    "volume": "57"
   },
   {
-    "id": "mckelvey1976intransitivities",
-    "type": "article-journal",
-    "title": "Intransitivities in Multidimensional Voting Models and Some Implications for Agenda Control",
+    "DOI": "10.1016/0022-0531(76)90040-5",
+    "URL": "https://doi.org/10.1016/0022-0531%2876%2990040-5",
     "author": [
       {
         "family": "McKelvey",
         "given": "Richard D."
       }
     ],
+    "container-title": "Journal of Economic Theory",
+    "id": "mckelvey1976intransitivities",
+    "issue": "3",
     "issued": {
       "date-parts": [
         [
@@ -2567,23 +3289,23 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1016/0022-0531%2876%2990040-5",
-    "DOI": "10.1016/0022-0531(76)90040-5",
-    "container-title": "Journal of Economic Theory",
-    "volume": "12",
-    "issue": "3",
-    "page": "472-482"
+    "page": "472-482",
+    "title": "Intransitivities in Multidimensional Voting Models and Some Implications for Agenda Control",
+    "type": "article-journal",
+    "volume": "12"
   },
   {
-    "id": "laver2005dynamics",
-    "type": "article-journal",
-    "title": "Policy and the Dynamics of Political Competition",
+    "DOI": "10.1017/S0003055405051646",
+    "URL": "https://doi.org/10.1017/S0003055405051646",
     "author": [
       {
         "family": "Laver",
         "given": "Michael"
       }
     ],
+    "container-title": "American Political Science Review",
+    "id": "laver2005dynamics",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2591,17 +3313,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1017/S0003055405051646",
-    "DOI": "10.1017/S0003055405051646",
-    "container-title": "American Political Science Review",
-    "volume": "99",
-    "issue": "2",
-    "page": "263-281"
+    "page": "263-281",
+    "title": "Policy and the Dynamics of Political Competition",
+    "type": "article-journal",
+    "volume": "99"
   },
   {
-    "id": "laver2007endogenous",
-    "type": "article-journal",
-    "title": "Spatial Models of Political Competition with Endogenous Political Parties",
+    "DOI": "10.1098/rstb.2007.2062",
+    "URL": "https://doi.org/10.1098/rstb.2007.2062",
     "author": [
       {
         "family": "Laver",
@@ -2612,6 +3331,8 @@
         "given": "Michel"
       }
     ],
+    "container-title": "Philosophical Transactions of the Royal Society B",
+    "id": "laver2007endogenous",
     "issued": {
       "date-parts": [
         [
@@ -2619,16 +3340,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1098/rstb.2007.2062",
-    "DOI": "10.1098/rstb.2007.2062",
-    "container-title": "Philosophical Transactions of the Royal Society B",
-    "volume": "362",
-    "page": "1711-1721"
+    "page": "1711-1721",
+    "title": "Spatial Models of Political Competition with Endogenous Political Parties",
+    "type": "article-journal",
+    "volume": "362"
   },
   {
-    "id": "adams2009adjustment",
-    "type": "article-journal",
-    "title": "Policy Adjustment by Parties in Response to Rival Parties' Policy Shifts: Spatial Theory and the Dynamics of Party Competition in Twenty-Five Post-War Democracies",
+    "DOI": "10.1017/S0007123409000635",
+    "URL": "https://doi.org/10.1017/S0007123409000635",
     "author": [
       {
         "family": "Adams",
@@ -2639,6 +3358,9 @@
         "given": "Zeynep"
       }
     ],
+    "container-title": "British Journal of Political Science",
+    "id": "adams2009adjustment",
+    "issue": "4",
     "issued": {
       "date-parts": [
         [
@@ -2646,17 +3368,13 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1017/S0007123409000635",
-    "DOI": "10.1017/S0007123409000635",
-    "container-title": "British Journal of Political Science",
-    "volume": "39",
-    "issue": "4",
-    "page": "825-846"
+    "page": "825-846",
+    "title": "Policy Adjustment by Parties in Response to Rival Parties’ Policy Shifts: Spatial Theory and the Dynamics of Party Competition in Twenty-Five Post-War Democracies",
+    "type": "article-journal",
+    "volume": "39"
   },
   {
-    "id": "laver2011competition",
-    "type": "book",
-    "title": "Party Competition: An Agent-Based Model",
+    "URL": "https://academic.oup.com/princeton-scholarship-online/book/16259",
     "author": [
       {
         "family": "Laver",
@@ -2667,6 +3385,7 @@
         "given": "Ernest"
       }
     ],
+    "id": "laver2011competition",
     "issued": {
       "date-parts": [
         [
@@ -2674,13 +3393,13 @@
         ]
       ]
     },
-    "URL": "https://academic.oup.com/princeton-scholarship-online/book/16259",
-    "publisher": "Princeton University Press"
+    "publisher": "Princeton University Press",
+    "title": "Party Competition: An Agent-Based Model",
+    "type": "book"
   },
   {
-    "id": "adams2011listening",
-    "type": "article-journal",
-    "title": "Is Anybody Listening? Evidence That Voters Do Not Respond to European Parties' Policy Statements During Elections",
+    "DOI": "10.1111/j.1540-5907.2010.00489.x",
+    "URL": "https://doi.org/10.1111/j.1540-5907.2010.00489.x",
     "author": [
       {
         "family": "Adams",
@@ -2695,6 +3414,8 @@
         "given": "Zeynep"
       }
     ],
+    "container-title": "American Journal of Political Science",
+    "id": "adams2011listening",
     "issued": {
       "date-parts": [
         [
@@ -2702,14 +3423,12 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1111/j.1540-5907.2010.00489.x",
-    "DOI": "10.1111/j.1540-5907.2010.00489.x",
-    "container-title": "American Journal of Political Science"
+    "title": "Is Anybody Listening? Evidence That Voters Do Not Respond to European Parties’ Policy Statements During Elections",
+    "type": "article-journal"
   },
   {
-    "id": "bawn2012parties",
-    "type": "article-journal",
-    "title": "A Theory of Political Parties: Groups, Policy Demands and Nominations in American Politics",
+    "DOI": "10.1017/S1537592712001624",
+    "URL": "https://doi.org/10.1017/S1537592712001624",
     "author": [
       {
         "family": "Bawn",
@@ -2736,6 +3455,9 @@
         "given": "John"
       }
     ],
+    "container-title": "Perspectives on Politics",
+    "id": "bawn2012parties",
+    "issue": "3",
     "issued": {
       "date-parts": [
         [
@@ -2743,24 +3465,22 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1017/S1537592712001624",
-    "DOI": "10.1017/S1537592712001624",
-    "container-title": "Perspectives on Politics",
-    "volume": "10",
-    "issue": "3",
-    "page": "571-597"
+    "page": "571-597",
+    "title": "A Theory of Political Parties: Groups, Policy Demands and Nominations in American Politics",
+    "type": "article-journal",
+    "volume": "10"
   },
   {
-    "id": "schumacher2013position",
-    "type": "article-journal",
-    "title": "Why Do Parties Change Position? Party Organization and Environmental Incentives",
+    "DOI": "10.1017/S0022381613000145",
+    "URL": "https://doi.org/10.1017/S0022381613000145",
     "author": [
       {
         "family": "Schumacher",
         "given": "Gijs"
       },
       {
-        "family": "de Vries",
+        "dropping-particle": "de",
+        "family": "Vries",
         "given": "Catherine E."
       },
       {
@@ -2768,6 +3488,9 @@
         "given": "Barbara"
       }
     ],
+    "container-title": "The Journal of Politics",
+    "id": "schumacher2013position",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2775,22 +3498,21 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1017/S0022381613000145",
-    "DOI": "10.1017/S0022381613000145",
-    "container-title": "The Journal of Politics",
-    "volume": "75",
-    "issue": "2"
+    "title": "Why Do Parties Change Position? Party Organization and Environmental Incentives",
+    "type": "article-journal",
+    "volume": "75"
   },
   {
-    "id": "kurella2025salience",
-    "type": "article-journal",
-    "title": "A Formal Model of Party Competition with Salience",
+    "DOI": "10.1177/09516298241312345",
+    "URL": "https://doi.org/10.1177/09516298241312345",
     "author": [
       {
         "family": "Kurella",
         "given": "Anna-Sophie"
       }
     ],
+    "container-title": "Journal of Theoretical Politics",
+    "id": "kurella2025salience",
     "issued": {
       "date-parts": [
         [
@@ -2798,14 +3520,11 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1177/09516298241312345",
-    "DOI": "10.1177/09516298241312345",
-    "container-title": "Journal of Theoretical Politics"
+    "title": "A Formal Model of Party Competition with Salience",
+    "type": "article-journal"
   },
   {
-    "id": "poole1985spatial",
-    "type": "article-journal",
-    "title": "A Spatial Model for Legislative Roll Call Analysis",
+    "URL": "https://authors.library.caltech.edu/records/bf60d-20s91",
     "author": [
       {
         "family": "Poole",
@@ -2816,6 +3535,9 @@
         "given": "Howard"
       }
     ],
+    "container-title": "American Journal of Political Science",
+    "id": "poole1985spatial",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2823,16 +3545,14 @@
         ]
       ]
     },
-    "URL": "https://authors.library.caltech.edu/records/bf60d-20s91",
-    "container-title": "American Journal of Political Science",
-    "volume": "29",
-    "issue": "2",
-    "page": "357-384"
+    "page": "357-384",
+    "title": "A Spatial Model for Legislative Roll Call Analysis",
+    "type": "article-journal",
+    "volume": "29"
   },
   {
-    "id": "martin2002dynamic",
-    "type": "article-journal",
-    "title": "Dynamic Ideal Point Estimation via Markov Chain Monte Carlo for the U.S. Supreme Court, 1953-1999",
+    "DOI": "10.1093/pan/10.2.134",
+    "URL": "https://doi.org/10.1093/pan/10.2.134",
     "author": [
       {
         "family": "Martin",
@@ -2843,6 +3563,9 @@
         "given": "Kevin M."
       }
     ],
+    "container-title": "Political Analysis",
+    "id": "martin2002dynamic",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2850,17 +3573,13 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1093/pan/10.2.134",
-    "DOI": "10.1093/pan/10.2.134",
-    "container-title": "Political Analysis",
-    "volume": "10",
-    "issue": "2",
-    "page": "134-153"
+    "page": "134-153",
+    "title": "Dynamic Ideal Point Estimation via Markov Chain Monte Carlo for the U.S. Supreme Court, 1953-1999",
+    "type": "article-journal",
+    "volume": "10"
   },
   {
-    "id": "laver2003wordscores",
-    "type": "article-journal",
-    "title": "Extracting Policy Positions from Political Texts Using Words as Data",
+    "URL": "https://kenbenoit.net/pdfs/WORDSCORESAPSR.pdf",
     "author": [
       {
         "family": "Laver",
@@ -2875,6 +3594,9 @@
         "given": "John"
       }
     ],
+    "container-title": "American Political Science Review",
+    "id": "laver2003wordscores",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2882,16 +3604,14 @@
         ]
       ]
     },
-    "URL": "https://kenbenoit.net/pdfs/WORDSCORESAPSR.pdf",
-    "container-title": "American Political Science Review",
-    "volume": "97",
-    "issue": "2",
-    "page": "311-331"
+    "page": "311-331",
+    "title": "Extracting Policy Positions from Political Texts Using Words as Data",
+    "type": "article-journal",
+    "volume": "97"
   },
   {
-    "id": "clinton2004rollcall",
-    "type": "article-journal",
-    "title": "The Statistical Analysis of Roll Call Data",
+    "DOI": "10.1017/S0003055404001194",
+    "URL": "https://doi.org/10.1017/S0003055404001194",
     "author": [
       {
         "family": "Clinton",
@@ -2906,6 +3626,9 @@
         "given": "Douglas"
       }
     ],
+    "container-title": "American Political Science Review",
+    "id": "clinton2004rollcall",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -2913,17 +3636,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1017/S0003055404001194",
-    "DOI": "10.1017/S0003055404001194",
-    "container-title": "American Political Science Review",
-    "volume": "98",
-    "issue": "2",
-    "page": "355-370"
+    "page": "355-370",
+    "title": "The Statistical Analysis of Roll Call Data",
+    "type": "article-journal",
+    "volume": "98"
   },
   {
-    "id": "nokken2004defection",
-    "type": "article-journal",
-    "title": "Congressional Party Defection in American History",
+    "DOI": "10.3162/036298004X201294",
+    "URL": "https://doi.org/10.3162/036298004X201294",
     "author": [
       {
         "family": "Nokken",
@@ -2934,6 +3654,9 @@
         "given": "Keith T."
       }
     ],
+    "container-title": "Legislative Studies Quarterly",
+    "id": "nokken2004defection",
+    "issue": "4",
     "issued": {
       "date-parts": [
         [
@@ -2941,17 +3664,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.3162/036298004X201294",
-    "DOI": "10.3162/036298004X201294",
-    "container-title": "Legislative Studies Quarterly",
-    "volume": "29",
-    "issue": "4",
-    "page": "545-568"
+    "page": "545-568",
+    "title": "Congressional Party Defection in American History",
+    "type": "article-journal",
+    "volume": "29"
   },
   {
-    "id": "slapin2008wordfish",
-    "type": "article-journal",
-    "title": "A Scaling Model for Estimating Time-Series Party Positions from Texts",
+    "DOI": "10.1111/j.1540-5907.2008.00338.x",
+    "URL": "https://doi.org/10.1111/j.1540-5907.2008.00338.x",
     "author": [
       {
         "family": "Slapin",
@@ -2962,6 +3682,9 @@
         "given": "Sven-Oliver"
       }
     ],
+    "container-title": "American Journal of Political Science",
+    "id": "slapin2008wordfish",
+    "issue": "3",
     "issued": {
       "date-parts": [
         [
@@ -2969,17 +3692,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1111/j.1540-5907.2008.00338.x",
-    "DOI": "10.1111/j.1540-5907.2008.00338.x",
-    "container-title": "American Journal of Political Science",
-    "volume": "52",
-    "issue": "3",
-    "page": "705-722"
+    "page": "705-722",
+    "title": "A Scaling Model for Estimating Time-Series Party Positions from Texts",
+    "type": "article-journal",
+    "volume": "52"
   },
   {
-    "id": "lo2014common",
-    "type": "article-journal",
-    "title": "A Common Left-Right Scale for Voters and Parties in Europe",
+    "DOI": "10.1093/pan/mpt028",
+    "URL": "https://doi.org/10.1093/pan/mpt028",
     "author": [
       {
         "family": "Lo",
@@ -2994,6 +3714,9 @@
         "given": "Thomas"
       }
     ],
+    "container-title": "Political Analysis",
+    "id": "lo2014common",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -3001,17 +3724,13 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1093/pan/mpt028",
-    "DOI": "10.1093/pan/mpt028",
-    "container-title": "Political Analysis",
-    "volume": "22",
-    "issue": "2",
-    "page": "205-223"
+    "page": "205-223",
+    "title": "A Common Left-Right Scale for Voters and Parties in Europe",
+    "type": "article-journal",
+    "volume": "22"
   },
   {
-    "id": "caughey2015dynamic",
-    "type": "article-journal",
-    "title": "Dynamic Estimation of Latent Opinion Using a Hierarchical Group-Level IRT Model",
+    "URL": "https://devincaughey.github.io/files/caughey_warshaw_2015_dynamic_opinion_irt/caughey_warshaw_2015_dynamic_opinion_irt.pdf",
     "author": [
       {
         "family": "Caughey",
@@ -3022,6 +3741,9 @@
         "given": "Christopher"
       }
     ],
+    "container-title": "Political Analysis",
+    "id": "caughey2015dynamic",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -3029,16 +3751,14 @@
         ]
       ]
     },
-    "URL": "https://devincaughey.github.io/files/caughey_warshaw_2015_dynamic_opinion_irt/caughey_warshaw_2015_dynamic_opinion_irt.pdf",
-    "container-title": "Political Analysis",
-    "volume": "23",
-    "issue": "2",
-    "page": "197-211"
+    "page": "197-211",
+    "title": "Dynamic Estimation of Latent Opinion Using a Hierarchical Group-Level IRT Model",
+    "type": "article-journal",
+    "volume": "23"
   },
   {
-    "id": "bailey2017dynamic",
-    "type": "article-journal",
-    "title": "Estimating Dynamic State Preferences from United Nations Voting Data",
+    "DOI": "10.1177/0022002715595700",
+    "URL": "https://doi.org/10.1177/0022002715595700",
     "author": [
       {
         "family": "Bailey",
@@ -3053,6 +3773,9 @@
         "given": "Erik"
       }
     ],
+    "container-title": "Journal of Conflict Resolution",
+    "id": "bailey2017dynamic",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -3060,17 +3783,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1177/0022002715595700",
-    "DOI": "10.1177/0022002715595700",
-    "container-title": "Journal of Conflict Resolution",
-    "volume": "61",
-    "issue": "2",
-    "page": "430-456"
+    "page": "430-456",
+    "title": "Estimating Dynamic State Preferences from United Nations Voting Data",
+    "type": "article-journal",
+    "volume": "61"
   },
   {
-    "id": "kim2018preferences",
-    "type": "article-journal",
-    "title": "Estimating Spatial Preferences from Votes and Text",
+    "DOI": "10.1017/pan.2018.7",
+    "URL": "https://doi.org/10.1017/pan.2018.7",
     "author": [
       {
         "family": "Kim",
@@ -3085,6 +3805,9 @@
         "given": "Marc"
       }
     ],
+    "container-title": "Political Analysis",
+    "id": "kim2018preferences",
+    "issue": "2",
     "issued": {
       "date-parts": [
         [
@@ -3092,17 +3815,13 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1017/pan.2018.7",
-    "DOI": "10.1017/pan.2018.7",
-    "container-title": "Political Analysis",
-    "volume": "26",
-    "issue": "2",
-    "page": "210-229"
+    "page": "210-229",
+    "title": "Estimating Spatial Preferences from Votes and Text",
+    "type": "article-journal",
+    "volume": "26"
   },
   {
-    "id": "vavra2024structural",
-    "type": "article-journal",
-    "title": "A Structural Text-Based Scaling Model for Analyzing Political Discourse",
+    "URL": "https://arxiv.org/abs/2410.11897v1",
     "author": [
       {
         "family": "Vavra",
@@ -3121,6 +3840,8 @@
         "given": "Paul"
       }
     ],
+    "container-title": "arXiv preprint",
+    "id": "vavra2024structural",
     "issued": {
       "date-parts": [
         [
@@ -3128,20 +3849,21 @@
         ]
       ]
     },
-    "URL": "https://arxiv.org/abs/2410.11897v1",
-    "container-title": "arXiv preprint",
-    "note": "Version 1"
+    "note": "Version 1",
+    "title": "A Structural Text-Based Scaling Model for Analyzing Political Discourse",
+    "type": "article-journal"
   },
   {
-    "id": "degroot1974consensus",
-    "type": "article-journal",
-    "title": "Reaching a Consensus",
+    "URL": "https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_consensus.pdf",
     "author": [
       {
         "family": "DeGroot",
         "given": "Morris H."
       }
     ],
+    "container-title": "Journal of the American Statistical Association",
+    "id": "degroot1974consensus",
+    "issue": "345",
     "issued": {
       "date-parts": [
         [
@@ -3149,16 +3871,14 @@
         ]
       ]
     },
-    "URL": "https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_consensus.pdf",
-    "container-title": "Journal of the American Statistical Association",
-    "volume": "69",
-    "issue": "345",
-    "page": "118-121"
+    "page": "118-121",
+    "title": "Reaching a Consensus",
+    "type": "article-journal",
+    "volume": "69"
   },
   {
-    "id": "deffuant2000mixing",
-    "type": "article-journal",
-    "title": "Mixing Beliefs among Interacting Agents",
+    "DOI": "10.1142/S0219525900000078",
+    "URL": "https://doi.org/10.1142/S0219525900000078",
     "author": [
       {
         "family": "Deffuant",
@@ -3177,6 +3897,8 @@
         "given": "Gerard"
       }
     ],
+    "container-title": "Advances in Complex Systems",
+    "id": "deffuant2000mixing",
     "issued": {
       "date-parts": [
         [
@@ -3184,16 +3906,13 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1142/S0219525900000078",
-    "DOI": "10.1142/S0219525900000078",
-    "container-title": "Advances in Complex Systems",
-    "volume": "3",
-    "page": "87-98"
+    "page": "87-98",
+    "title": "Mixing Beliefs among Interacting Agents",
+    "type": "article-journal",
+    "volume": "3"
   },
   {
-    "id": "hegselmann2002opinion",
-    "type": "article-journal",
-    "title": "Opinion Dynamics and Bounded Confidence: Models, Analysis and Simulation",
+    "URL": "https://www.jasss.org/5/3/2.html",
     "author": [
       {
         "family": "Hegselmann",
@@ -3204,6 +3923,9 @@
         "given": "Ulrich"
       }
     ],
+    "container-title": "Journal of Artificial Societies and Social Simulation",
+    "id": "hegselmann2002opinion",
+    "issue": "3",
     "issued": {
       "date-parts": [
         [
@@ -3211,15 +3933,13 @@
         ]
       ]
     },
-    "URL": "https://www.jasss.org/5/3/2.html",
-    "container-title": "Journal of Artificial Societies and Social Simulation",
-    "volume": "5",
-    "issue": "3"
+    "title": "Opinion Dynamics and Bounded Confidence: Models, Analysis and Simulation",
+    "type": "article-journal",
+    "volume": "5"
   },
   {
-    "id": "castellano2009social",
-    "type": "article-journal",
-    "title": "Statistical Physics of Social Dynamics",
+    "DOI": "10.1103/RevModPhys.81.591",
+    "URL": "https://doi.org/10.1103/RevModPhys.81.591",
     "author": [
       {
         "family": "Castellano",
@@ -3234,6 +3954,8 @@
         "given": "Vittorio"
       }
     ],
+    "container-title": "Reviews of Modern Physics",
+    "id": "castellano2009social",
     "issued": {
       "date-parts": [
         [
@@ -3241,16 +3963,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1103/RevModPhys.81.591",
-    "DOI": "10.1103/RevModPhys.81.591",
-    "container-title": "Reviews of Modern Physics",
-    "volume": "81",
-    "page": "591-646"
+    "page": "591-646",
+    "title": "Statistical Physics of Social Dynamics",
+    "type": "article-journal",
+    "volume": "81"
   },
   {
-    "id": "dandekar2013biased",
-    "type": "article-journal",
-    "title": "Biased Assimilation, Homophily, and the Dynamics of Polarization",
+    "DOI": "10.1073/pnas.1217220110",
+    "URL": "https://doi.org/10.1073/pnas.1217220110",
     "author": [
       {
         "family": "Dandekar",
@@ -3265,6 +3985,8 @@
         "given": "David T."
       }
     ],
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "id": "dandekar2013biased",
     "issued": {
       "date-parts": [
         [
@@ -3272,14 +3994,12 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1073/pnas.1217220110",
-    "DOI": "10.1073/pnas.1217220110",
-    "container-title": "Proceedings of the National Academy of Sciences"
+    "title": "Biased Assimilation, Homophily, and the Dynamics of Polarization",
+    "type": "article-journal"
   },
   {
-    "id": "baumann2020echo",
-    "type": "article-journal",
-    "title": "Modeling Echo Chambers and Polarization Dynamics in Social Networks",
+    "DOI": "10.1103/PhysRevLett.124.048301",
+    "URL": "https://doi.org/10.1103/PhysRevLett.124.048301",
     "author": [
       {
         "family": "Baumann",
@@ -3298,6 +4018,8 @@
         "given": "Michele"
       }
     ],
+    "container-title": "Physical Review Letters",
+    "id": "baumann2020echo",
     "issued": {
       "date-parts": [
         [
@@ -3305,16 +4027,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1103/PhysRevLett.124.048301",
-    "DOI": "10.1103/PhysRevLett.124.048301",
-    "container-title": "Physical Review Letters",
-    "volume": "124",
-    "page": "048301"
+    "page": "048301",
+    "title": "Modeling Echo Chambers and Polarization Dynamics in Social Networks",
+    "type": "article-journal",
+    "volume": "124"
   },
   {
-    "id": "yang2020satisficing",
-    "type": "article-journal",
-    "title": "Why Are U.S. Parties So Polarized? A \"Satisficing\" Dynamical Model",
+    "DOI": "10.1137/19M1254246",
+    "URL": "https://doi.org/10.1137/19M1254246",
     "author": [
       {
         "family": "Yang",
@@ -3333,6 +4053,9 @@
         "given": "Adilson E."
       }
     ],
+    "container-title": "SIAM Review",
+    "id": "yang2020satisficing",
+    "issue": "3",
     "issued": {
       "date-parts": [
         [
@@ -3340,17 +4063,14 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1137/19M1254246",
-    "DOI": "10.1137/19M1254246",
-    "container-title": "SIAM Review",
-    "volume": "62",
-    "issue": "3",
-    "page": "646-657"
+    "page": "646-657",
+    "title": "Why Are U.S. Parties So Polarized? A “Satisficing” Dynamical Model",
+    "type": "article-journal",
+    "volume": "62"
   },
   {
-    "id": "baumann2021ideological",
-    "type": "article-journal",
-    "title": "Emergence of Polarized Ideological Opinions in Multidimensional Topic Spaces",
+    "DOI": "10.1103/PhysRevX.11.011012",
+    "URL": "https://doi.org/10.1103/PhysRevX.11.011012",
     "author": [
       {
         "family": "Baumann",
@@ -3369,6 +4089,8 @@
         "given": "Michele"
       }
     ],
+    "container-title": "Physical Review X",
+    "id": "baumann2021ideological",
     "issued": {
       "date-parts": [
         [
@@ -3376,22 +4098,22 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1103/PhysRevX.11.011012",
-    "DOI": "10.1103/PhysRevX.11.011012",
-    "container-title": "Physical Review X",
-    "volume": "11",
-    "page": "011012"
+    "page": "011012",
+    "title": "Emergence of Polarized Ideological Opinions in Multidimensional Topic Spaces",
+    "type": "article-journal",
+    "volume": "11"
   },
   {
-    "id": "venegeroles2025median",
-    "type": "article-journal",
-    "title": "Beyond the Median Voter: A Model of How the Ideological Dimension Shapes Party Polarization",
+    "DOI": "10.1103/PhysRevE.111.054316",
+    "URL": "https://doi.org/10.1103/PhysRevE.111.054316",
     "author": [
       {
         "family": "Venegeroles",
         "given": "Roberto"
       }
     ],
+    "container-title": "Physical Review E",
+    "id": "venegeroles2025median",
     "issued": {
       "date-parts": [
         [
@@ -3399,16 +4121,13 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1103/PhysRevE.111.054316",
-    "DOI": "10.1103/PhysRevE.111.054316",
-    "container-title": "Physical Review E",
-    "volume": "111",
-    "page": "054316"
+    "page": "054316",
+    "title": "Beyond the Median Voter: A Model of How the Ideological Dimension Shapes Party Polarization",
+    "type": "article-journal",
+    "volume": "111"
   },
   {
-    "id": "mirandamachado2026symmetry",
-    "type": "article-journal",
-    "title": "Symmetry Breaking, Hysteresis, and Convergence to the Mean Voter in Two-Party Spatial Competition",
+    "URL": "https://arxiv.org/abs/2601.07108v1",
     "author": [
       {
         "family": "Miranda Machado",
@@ -3419,6 +4138,8 @@
         "given": "Roberto"
       }
     ],
+    "container-title": "arXiv preprint",
+    "id": "mirandamachado2026symmetry",
     "issued": {
       "date-parts": [
         [
@@ -3426,14 +4147,13 @@
         ]
       ]
     },
-    "URL": "https://arxiv.org/abs/2601.07108v1",
-    "container-title": "arXiv preprint",
-    "note": "Version 1"
+    "note": "Version 1",
+    "title": "Symmetry Breaking, Hysteresis, and Convergence to the Mean Voter in Two-Party Spatial Competition",
+    "type": "article-journal"
   },
   {
-    "id": "rovny2025ches",
-    "type": "article-journal",
-    "title": "The 2024 Chapel Hill Expert Survey on Political Party Positioning in Europe: Twenty-Five Years of Party Positional Data",
+    "DOI": "10.1016/j.electstud.2025.102981",
+    "URL": "https://doi.org/10.1016/j.electstud.2025.102981",
     "author": [
       {
         "family": "Rovny",
@@ -3468,6 +4188,8 @@
         "given": "Milada Anna"
       }
     ],
+    "container-title": "Electoral Studies",
+    "id": "rovny2025ches",
     "issued": {
       "date-parts": [
         [
@@ -3475,10 +4197,9 @@
         ]
       ]
     },
-    "URL": "https://doi.org/10.1016/j.electstud.2025.102981",
-    "DOI": "10.1016/j.electstud.2025.102981",
-    "container-title": "Electoral Studies",
-    "volume": "97",
-    "page": "102981"
+    "page": "102981",
+    "title": "The 2024 Chapel Hill Expert Survey on Political Party Positioning in Europe: Twenty-Five Years of Party Positional Data",
+    "type": "article-journal",
+    "volume": "97"
   }
 ]
